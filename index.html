@@ -346,15 +346,6 @@
           <p class="text-sm font-semibold text-gray-700 dark:text-gray-200">Python · Flask · SQLite · Plotly.js</p>
         </div>
 
-        <figure class="space-y-3">
-          <a href="flask-stock-dashboard.png" class="block overflow-hidden rounded-2xl border border-blue-500/30" aria-label="Flask 주식 시세 대시보드 캡처 원본 보기">
-            <img src="flask-stock-dashboard.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 주식 시세 대시보드의 SQLite 저장소 선택, 코스피·코스닥 시장 요약, 종목 비교 화면" />
-          </a>
-          <figcaption class="text-sm text-gray-600 dark:text-gray-300">
-            Flask 주식 시세 대시보드 실행 화면 · 2026년 12월 2일 저장 데이터
-          </figcaption>
-        </figure>
-
         <dl class="grid gap-4 sm:grid-cols-2">
           <div class="rounded-2xl bg-blue-500/5 p-4">
             <dt class="font-bold text-gray-900 dark:text-white">주식 시세 시각화</dt>
@@ -373,6 +364,84 @@
             <dd class="mt-1 text-sm leading-relaxed text-gray-600 dark:text-gray-300">시세와 공시를 종목코드로 결합해 SQLite에 저장하고, 결과를 Excel·JSON·CSV로 내보냅니다.</dd>
           </div>
         </dl>
+
+        <section aria-labelledby="flask-gallery-title" class="space-y-4">
+          <h4 id="flask-gallery-title" class="text-xl font-bold text-gray-900 dark:text-white">Flask 실행 화면</h4>
+          <div class="grid gap-5 md:grid-cols-2">
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-stock-dashboard.png" class="block hover:opacity-90 transition-opacity" aria-label="주식 시세 화면 원본 보기">
+                <img src="flask-stock-dashboard.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 주식 시세 페이지. 2026년 12월 2일 저장 시세와 시장 요약" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">주식 시세</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">2026년 12월 2일 저장 시세와 시장 요약</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-dart.png" class="block hover:opacity-90 transition-opacity" aria-label="DART 공시 화면 원본 보기">
+                <img src="flask-dart.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask DART 공시 페이지. 공시 수집 설정, 접수일 필터와 유형별 차트" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">DART 공시</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">공시 수집 설정, 접수일 필터와 유형별 차트</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-finance.png" class="block hover:opacity-90 transition-opacity" aria-label="재무비율 분석 화면 원본 보기">
+                <img src="flask-finance.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 재무비율 분석 페이지. 삼성전자 재무비율 요약과 연도별 비교" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">재무비율 분석</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">삼성전자 재무비율 요약과 연도별 비교</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-bundle.png" class="block hover:opacity-90 transition-opacity" aria-label="시세·공시 통합 번들 화면 원본 보기">
+                <img src="flask-bundle.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 시세·공시 통합 번들 페이지. 종목별 결합 데이터와 내보내기" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">시세·공시 통합 번들</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">종목별 결합 데이터와 내보내기</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-report.png" class="block hover:opacity-90 transition-opacity" aria-label="분야별 상위 10개 기업 보고서 화면 원본 보기">
+                <img src="flask-report.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 분야별 상위 10개 기업 보고서 페이지. 산업별 시가총액과 수익성 지표 비교" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">분야별 상위 10개 기업 보고서</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">산업별 시가총액과 수익성 지표 비교</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-tests.png" class="block hover:opacity-90 transition-opacity" aria-label="테스트 상태 화면 원본 보기">
+                <img src="flask-tests.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 테스트 상태 페이지. 테스트 영역과 실행 상태" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">테스트 상태</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">테스트 영역과 실행 상태</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-spec.png" class="block hover:opacity-90 transition-opacity" aria-label="프로젝트 명세 화면 원본 보기">
+                <img src="flask-spec.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 프로젝트 명세 페이지. 엑셀 명세서 열람 화면" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">프로젝트 명세</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">엑셀 명세서 열람 화면</p>
+              </figcaption>
+            </figure>
+            <figure class="min-w-0 overflow-hidden rounded-2xl border border-blue-500/30">
+              <a href="flask-scenario.png" class="block hover:opacity-90 transition-opacity" aria-label="사용 시나리오 화면 원본 보기">
+                <img src="flask-scenario.png" width="1440" height="1000" loading="lazy" decoding="async" class="block h-auto w-full" alt="Flask 사용 시나리오 페이지. 프로젝트 사용 흐름과 기능 설명" />
+              </a>
+              <figcaption class="space-y-1 px-4 py-3">
+                <p class="font-bold text-gray-900 dark:text-white">사용 시나리오</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">프로젝트 사용 흐름과 기능 설명</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
 
         <details class="rounded-2xl border border-blue-500/30 p-4 sm:p-5">
           <summary class="cursor-pointer font-bold text-blue-700 dark:text-blue-300">듀퐁 분석 예시 보기</summary>
